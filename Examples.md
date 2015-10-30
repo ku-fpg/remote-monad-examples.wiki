@@ -1,7 +1,7 @@
 
 Examples from the paper:
 
-Model  | Desc                    |
+Model  | Desc                    | Impl of Remote type
 -------|-------------------------|-------
 ASync  | send without reply      | Command :: *
 Sync   | send and wait for reply | Procedure :: * -> *
