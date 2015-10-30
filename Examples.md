@@ -13,9 +13,12 @@ Deep & Strong | |
 
 ### Questions / Design Points
 
- * Reify of remote requests?
-   * `RCommand` vs `Transport Command`
- * Monad stack used to implement plumbing
+Server
+ * Reify of remote requests via RCommand
+ * Reify of remote requests via `Transport Command`
+
+Client
+ * Monad stack used to implement plumbing; or
  * Deep or Shallow implementation of Remote Monad
 
 
