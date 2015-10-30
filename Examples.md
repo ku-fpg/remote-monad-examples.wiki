@@ -7,6 +7,9 @@ ASync  | send without reply      | Command :: *
 Sync   | send and wait for reply | Procedure :: * -> *
 Weak   | send monad piecemeal    | Remote a ~ ReaderT Device IO a
 Strong | send packet             | Deep embedding of Remote (Bind, Return, Command, Procedure)
+Strong Applicative | | 
+Deep & Strong | |
+
 
 ### Questions / Design Points
 
