@@ -7,8 +7,8 @@ ASync  | send without reply      | Command :: *
 Sync   | send and wait for reply | Procedure :: * -> *
 Weak   | send monad piecemeal    | Remote a ~ ReaderT Device IO a
 Strong | send packet             | Remote a ~ ReaderT Device (StateT [Command] IO) a 
-Strong Applicative | | 
-Deep & Strong | |
+Strong Applicative | send all commands and procedures |Remote a ~ WriterT [Prim] (State [String]) a 
+Deep & Strong | | Remote a ~ ReaderT Device (StateT ([Command],id) IO) a
 
 
 ### Questions / Design Points
